@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML Links</title>
+
+
+	<style> 
+       a:link 
+       {
+             color: pink;
+             background-color: transparent;
+             text-decoration: none;
+       }
+       a:visited
+       {
+       	    color: skyblue;
+
+       }
+       a:hover  
+       {
+       	    color: goldenrod;
+       	    background-color: silver;
+       }
+    </style>
+<head>
+<body>
+
+
+	<h3>Internal Links</h3>
+	<a href="basic_structure.html">HTML Basic Structure</a>
+
+    <h3>External Links</h3>
+    <a href="https://www.moh.gov.my/">Visit KKM Official Website</a>
+
+    <h3>Target Attributes</h3>
+    <a href="html_colours.html" target="_blank"> HTML Colours</a>
+    <a href="html_images.html" target="_self">HTML Images </a>
+
+    <h3>Image as Link</h3>
+    <a href="html_colours.html" target="_blank" title="HTML Color page">
+    	<img src="button/button.png">
+    </a>
+
+    <h3>Button as Link</h3>
+    <button onclick="document.location=
+    'basic_structure_html'">HTML Basic Structure</button>
+
+
+</body>
+<html>
